@@ -32,7 +32,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px}
 .btn-line{border-color:var(--line2);color:var(--text)}
 .btn-line:hover{border-color:var(--cyan);color:var(--cyan)}
 /* hero */
-.hero{padding:88px 0 64px;position:relative}
+.hero{padding:88px 0 64px;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;top:-120px;right:-200px;width:700px;height:700px;background:radial-gradient(closest-side,rgba(124,92,255,.28),transparent);filter:blur(20px);pointer-events:none}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
 h1{font-size:clamp(38px,5.4vw,62px);line-height:1.04;font-weight:800;letter-spacing:-1.5px;margin:18px 0 22px}
@@ -47,8 +47,8 @@ h1 span{background:linear-gradient(90deg,var(--violet2),var(--cyan));-webkit-bac
 .console-bar i:nth-child(1){background:#ff5f57}.console-bar i:nth-child(2){background:#febc2e}.console-bar i:nth-child(3){background:#28c840}
 .console-body{padding:18px}
 .row{display:grid;grid-template-columns:1.4fr 1fr 1fr .8fr;gap:10px;padding:11px 12px;border-radius:10px;font-size:13px;align-items:center}
-.row.head{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
-.row:not(.head){background:rgba(255,255,255,.03);border:1px solid var(--line);margin-top:8px}
+.row.thead{font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.row:not(.thead){background:rgba(255,255,255,.03);border:1px solid var(--line);margin-top:8px}
 .row b{font-weight:700}
 .tag{font-family:var(--mono);font-size:11px;padding:3px 8px;border-radius:6px;display:inline-block}
 .tag.on{background:rgba(46,230,214,.12);color:var(--cyan)}
@@ -178,7 +178,7 @@ footer .links{font-size:13px}
     <div class="console">
       <div class="console-bar"><i></i><i></i><i></i><span style="margin-left:8px">campaign-console · sample view</span></div>
       <div class="console-body">
-        <div class="row head"><span>Campaign</span><span>Source</span><span>Trend</span><span>State</span></div>
+        <div class="row thead"><span>Campaign</span><span>Source</span><span>Trend</span><span>State</span></div>
         <div class="row"><b>fin_lead_us_search</b><span>Google</span><div class="spark"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:70%"></i><i style="height:66%"></i><i style="height:84%"></i><i style="height:92%"></i></div><span class="tag on">Scaling</span></div>
         <div class="row"><b>ecom_bundle_ca_meta</b><span>Meta</span><div class="spark"><i style="height:60%"></i><i style="height:52%"></i><i style="height:58%"></i><i style="height:64%"></i><i style="height:61%"></i><i style="height:69%"></i><i style="height:72%"></i></div><span class="tag on">Live</span></div>
         <div class="row"><b>saas_trial_uk_native</b><span>Native</span><div class="spark"><i style="height:30%"></i><i style="height:36%"></i><i style="height:28%"></i><i style="height:44%"></i><i style="height:50%"></i><i style="height:47%"></i><i style="height:55%"></i></div><span class="tag test">Testing</span></div>
